@@ -1,0 +1,33 @@
+{
+  "name": "Pétale — Luxury Floral Boutique",
+  "short_name": "Pétale",
+  "description": "Luxury floral arrangements delivered fresh to your door.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#fdf8f4",
+  "theme_color": "#c8536e",
+  "orientation": "portrait",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/616/616408.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/616/616408.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Shop Now",
+      "url": "/index.html#shop",
+      "description": "Browse our flower collection"
+    }
+  ]
+}
